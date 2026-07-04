@@ -31,4 +31,4 @@ npm run dev   # http://localhost:3003 (llm-viz 日本語版は 3002)
 - ビジュアルはすべて SVG + requestAnimationFrame(`lib/useTime.ts`)によるアニメーション
 - 各ステップの図: `components/visuals.tsx` / 解説文: `components/stepsData.tsx`
 
-個人学習用・非公開。
+個人学習用
